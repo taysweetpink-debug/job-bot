@@ -1,0 +1,30 @@
+search:
+  job_titles:
+    - "Software Engineer"
+    - "Backend Developer"
+  location: "Remote"
+  salary_min: 80000
+  experience_levels:
+    - mid
+    - senior
+  sources:
+    - indeed
+    - ziprecruiter
+  max_jobs_per_run: 30
+  require_quick_apply: true
+
+ai:
+  model: "claude-sonnet-4-6"
+  qualification_threshold: 0.70
+  cover_letter_tone: "professional"
+
+application:
+  # Set to true to skip the review step and apply automatically to all qualified jobs
+  auto_apply: false
+  work_authorized: true
+  require_sponsorship: false
+
+rate_limiting:
+  min_delay_s: 3.0
+  max_delay_s: 8.0
+  max_applications_per_day: 20
